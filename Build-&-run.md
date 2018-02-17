@@ -4,5 +4,7 @@ make
 make sim  
 ## Only force code style in all .h and .cpp files in sim/ directory:  
 make code-style  
-## Run:
-./build/riscvsim
+## Run:  
+./build/riscvsim  
+## Create callgrind profile:  
+make profile
